@@ -1,0 +1,43 @@
+body{
+	background-color: lightgray;
+	
+}
+
+
+
+ul{
+	list-style: none;
+}
+nav{
+	display:flex;
+	justify-content: flex-end;
+}
+
+.main{
+	display:flex;
+	justify-content: center;
+	color: blue;
+	margin-bottom: 50px;
+	text-decoration: underline;
+
+}
+
+
+.card{
+	border: 1px solid blue;
+	width: 300px;
+	margin-bottom: 30px;
+	padding: 20px;
+	background-color: white;
+	border-radius: 10px;
+	
+}
+
+.card-content{
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+
+li{
+	font-size: 20px;
+}
